@@ -1,0 +1,24 @@
+{
+  "name": "seatweave",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests",
+    "build": "vite build --base=./",
+    "dev": "vite",
+    "verify": "node scripts/run.mjs --verify",
+    "build:demo": "vite build --mode demo --base=./ --outDir dist-demo"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "genlayer-js": "2.0.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright-core": "1.65.1",
+    "vite": "6.4.6"
+  },
+  "overrides": {
+    "ws": "8.23.1"
+  }
+}

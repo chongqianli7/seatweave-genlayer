@@ -1,0 +1,14 @@
+{
+  "address": "0xCd60811d1fa50291098f3800fa9787A695BC9801",
+  "hash": "0xcb0cf02e2caccbaf705b5d67a7ef700c4424cac95247c32e198a23a78e0cc58e",
+  "receipts": {
+    "1": "0x85f897f61de1e01d297dbd0899bca4056ec38b80f7fce1a94f5e7327843dfe0f",
+    "2": "0xc3a5aad247857831f3c656e2eb02972aabcc218d17e95060ef8aec4b3d312a6d",
+    "3": "0xeb21c032544f1660f1810347d957c3e149379b74d19c6171ecac86519f8ca86e"
+  },
+  "examples": [
+    1,
+    2,
+    3
+  ]
+}

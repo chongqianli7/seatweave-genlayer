@@ -1,0 +1,45 @@
+{
+  "address": "0xCd60811d1fa50291098f3800fa9787A695BC9801",
+  "signing": "Browser Demo accounts",
+  "viewports": [],
+  "transactions": {
+    "create": {
+      "hash": "0x9cb64947cb09261f6d8d037f4735d0e195d7cebb78674a6ccebb719d43fe4929",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    },
+    "resolve": {
+      "hash": "0xeb21c032544f1660f1810347d957c3e149379b74d19c6171ecac86519f8ca86e",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    }
+  },
+  "state": {
+    "3": {
+      "owner": "0x1a1f87f75f99ac0fc46d7274960c82464244b303",
+      "delegate": "0x1d71fd89cdfa4f7a13715bce2084acab86642774",
+      "codes": [
+        "KEN",
+        "UGA"
+      ],
+      "year": 2022,
+      "seats": 11,
+      "status": "RATIFIED",
+      "populations": [
+        54252461,
+        47312719
+      ],
+      "allocation": [
+        6,
+        5
+      ]
+    }
+  },
+  "owner": "0x1a1f87f75f99ac0fc46d7274960c82464244b303",
+  "reviewer": "0x1d71fd89cdfa4f7a13715bce2084acab86642774",
+  "demoUrl": "http://127.0.0.1:4520/"
+}

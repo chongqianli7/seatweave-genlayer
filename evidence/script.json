@@ -1,0 +1,99 @@
+{
+  "chainId": 61999,
+  "sourceSha256": "230506dd13c1046a291fc34b4bde94ce29c1c4b10e5e8d6325b32fe2ba11f81d",
+  "transactions": {
+    "deploy": {
+      "hash": "0xcb0cf02e2caccbaf705b5d67a7ef700c4424cac95247c32e198a23a78e0cc58e",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    },
+    "draft": {
+      "hash": "0xb14bbd4eb327e428861885ec48eccf46e41c80076ffe3ff133f7742a388cbaf9",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    },
+    "owner": {
+      "hash": "0x08c5359b336a3a40646d1a4df8baf8105b3b13bf1f18f55a751ca3db992a7070",
+      "status": "FINALIZED",
+      "execution": "ERROR",
+      "consensus": "MAJORITY_AGREE",
+      "reason": "DELEGATE_REQUIRED"
+    },
+    "ratify": {
+      "hash": "0x85f897f61de1e01d297dbd0899bca4056ec38b80f7fce1a94f5e7327843dfe0f",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    },
+    "repeat": {
+      "hash": "0x11e7c0324cd976ca5bc577a6391a788058db25e445d8381fb5736c04a335e8a4",
+      "status": "FINALIZED",
+      "execution": "ERROR",
+      "consensus": "MAJORITY_AGREE",
+      "reason": "PLAN_FINAL"
+    },
+    "small": {
+      "hash": "0x8b9a659c7bc83907cc01d11653a6959864f957766c75e991002ad9a3ada31d77",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    },
+    "freeze": {
+      "hash": "0xc3a5aad247857831f3c656e2eb02972aabcc218d17e95060ef8aec4b3d312a6d",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "reason": null
+    }
+  },
+  "state": {
+    "1": {
+      "owner": "0xb2f107c811d345d5012a20f85bafa9bbcdc5905a",
+      "delegate": "0xe3fd71f6bab0090a9157bea40ee39a21fcded47e",
+      "codes": [
+        "KEN",
+        "UGA"
+      ],
+      "year": 2022,
+      "seats": 11,
+      "status": "RATIFIED",
+      "populations": [
+        54252461,
+        47312719
+      ],
+      "allocation": [
+        6,
+        5
+      ]
+    },
+    "2": {
+      "owner": "0xb2f107c811d345d5012a20f85bafa9bbcdc5905a",
+      "delegate": "0xe3fd71f6bab0090a9157bea40ee39a21fcded47e",
+      "codes": [
+        "KEN",
+        "IND"
+      ],
+      "year": 2022,
+      "seats": 5,
+      "status": "FROZEN",
+      "populations": [
+        54252461,
+        1425423212
+      ],
+      "allocation": [
+        0,
+        5
+      ]
+    }
+  },
+  "owner": "0xb2f107c811d345d5012a20f85bafa9bbcdc5905a",
+  "reviewer": "0xe3fd71f6bab0090a9157bea40ee39a21fcded47e",
+  "address": "0xCd60811d1fa50291098f3800fa9787A695BC9801",
+  "deployedSourceMatches": true
+}
