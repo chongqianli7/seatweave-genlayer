@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Seatweave</title>
+  <script type="module" crossorigin src="./assets/index-mrAvG7mR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dljno66T.css">
+
+  <body>
+    <header>
+      <strong>Seatweave</strong
+      ><small>COUNCIL RECORDS / STABLE STUDIONET</small>
+    </header>
+    <main>
+      <section class="spread">
+        <article>
+          <small>BILATERAL ASSEMBLY</small>
+          <h1>A seat at<br />the table.</h1>
+          <p>
+            Co-sign a council split using a published population year. If either
+            region loses its voice, the plan freezes.
+          </p>
+          <nav>
+            <div id="history"></div>
+            <form id="lookup">
+              <input
+                id="number"
+                type="number"
+                min="1"
+                required
+                aria-label="Record number"
+              /><button>Open</button>
+            </form>
+          </nav>
+          <div id="identity"></div>
+          <button id="connect">Connect Wallet</button>
+          <div id="notice" role="status"></div>
+        </article>
+        <section class="paper">
+          <div id="record"></div>
+          <div id="proof"></div>
+        </section>
+      </section>
+      <details>
+        <summary>Draft an allocation</summary>
+        <form id="start">
+          <label>First region<select id="left"></select></label
+          ><label>Second region<select id="right"></select></label
+          ><label
+            >Year<input
+              id="year"
+              type="number"
+              min="2000"
+              max="2022"
+              value="2022"
+              required /></label
+          ><label
+            >Seats<input
+              id="seats"
+              type="number"
+              min="3"
+              max="51"
+              value="11"
+              required /></label
+          ><label
+            >Independent delegate<input
+              id="delegate"
+              pattern="0x[0-9a-fA-F]{40}"
+              required /></label
+          ><button class="primary">Submit draft</button>
+        </form>
+      </details>
+    </main>
+    <footer>
+      Seatweave
+      <a href="https://github.com/chongqianli7/seatweave-genlayer"
+        >Source & evidence ↗</a
+      >
+    </footer>
+    <dialog id="wallet">
+      <form method="dialog" class="dialog-head">
+        <h3>Signing identity</h3>
+        <button>Close</button>
+      </form>
+      <div id="providers"></div>
+      <div id="wallet-actions"></div>
+    </dialog>
+    <dialog id="confirm">
+      <form method="dialog">
+        <h3>Confirm action</h3>
+        <p id="intent"></p>
+        <button value="cancel">Cancel</button>
+        <button class="primary" value="sign">Sign and send</button>
+      </form>
+    </dialog>
+  </body>
+</html>
